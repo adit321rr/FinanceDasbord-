@@ -1,17 +1,21 @@
-# React + Vite
+# Personal Finance Dashboard 💰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplikasi *dashboard* berbasis web untuk mencatat dan memantau arus kas pribadi (pemasukan dan pengeluaran) secara *real-time*. Antarmuka dirancang bersih, *modern*, dan responsif menggunakan Tailwind CSS.
 
-Currently, two official plugins are available:
+## ✨ Fitur Utama
+* **Auto-Calculate Balance:** Saldo total, pemasukan, dan pengeluaran dihitung secara otomatis berdasarkan riwayat transaksi.
+* **Persistent Storage:** Data transaksi disimpan dengan aman di dalam `localStorage` *browser*, sehingga data tidak hilang meskipun halaman di-*refresh*.
+* **Responsive Design:** Tata letak (*layout*) otomatis menyesuaikan ukuran layar, nyaman digunakan di *smartphone* maupun desktop.
+* **Dynamic Styling:** Indikator warna otomatis berubah (hijau/biru untuk pemasukan, merah untuk pengeluaran) untuk memudahkan pembacaan data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Teknologi yang Digunakan
+* **Framework:** React JS (via Vite)
+* **Styling:** Tailwind CSS v4
+* **State Management:** React Hooks (`useState`, `useEffect`)
+* **Storage:** Browser Local Storage
 
-## React Compiler
+## 🛠️ Cara Menjalankan di Lokal
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# FinanceDasbord-
+1. **Clone repository ini:**
+   ```bash
+   git clone [https://github.com/username-kamu/FinanceDasbord.git](https://github.com/username-kamu/FinanceDasbord.git)
